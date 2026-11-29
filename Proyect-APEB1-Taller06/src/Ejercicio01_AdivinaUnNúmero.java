@@ -36,5 +36,22 @@ public class Ejercicio01_AdivinaUnNúmero {
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * run:
+Cuantos intentos necesitas: 
+4
+Adivina (0-20): 
+10
+No adivinaste: 
+Adivina (0-20): 
+5
+No adivinaste: 
+Adivina (0-20): 
+15
+No adivinaste: 
+Adivina (0-20): 
+19
+No adivinaste: 
+
+GAME OVER
+BUILD SUCCESSFUL (total time: 27 seconds)
  */

@@ -29,12 +29,38 @@ public class Ejercicio04_NóminaEmpresa {
             System.out.print("Costo por dias trabajados: ");
             precio = tcl.nextDouble();
             total = dias * precio;
-            System.out.print("Total a pagar:$ "+ total);
+            System.out.println("Total a pagar:$ "+ total);
         }
     }
 }
 
 /***
  * EVIDENCIA DEL RUN:
- * Pegue aquí la evidencia de la ejecución del .java
+ * run:
+Empleado #1
+Empleado: Andy
+Dias trabajados: 20
+Costo por dias trabajados: 15
+Total a pagar:$ 300.0
+Empleado #2
+Empleado: Diego
+Dias trabajados: 15
+Costo por dias trabajados: 10
+Total a pagar:$ 150.0
+Empleado #3
+Empleado: Juan
+Dias trabajados: 31
+Costo por dias trabajados: 20
+Total a pagar:$ 620.0
+Empleado #4
+Empleado: Carlos
+Dias trabajados: 30
+Costo por dias trabajados: 15
+Total a pagar:$ 450.0
+Empleado #5
+Empleado: Alexis
+Dias trabajados: 14
+Costo por dias trabajados: 15
+Total a pagar:$ 210.0
+BUILD SUCCESSFUL (total time: 1 minute 25 seconds)
  */
